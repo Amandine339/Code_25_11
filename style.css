@@ -1,0 +1,99 @@
+h1 {
+	color : #890620;
+	font-family: "Gloock", serif; 
+	font-size: 36px; 
+	text-align: center;
+}
+
+#titre {
+	background-color: #f5f3f4;
+	width: 700px;
+	margin: 50px auto;
+	padding: 20px ;
+	border-radius: 15px;
+	box-shadow: 5px 5px 8px grey;
+}
+
+
+h2 {
+	font-family: "Bebas Neue", sans-serif;
+	font-size: 33px;
+	color : #B6465F;
+	text-align : center
+}
+
+p {
+	font-family: "Inter", sans-serif;
+	color: rgb(73, 0, 0);
+	text-align: left;
+
+}
+
+h3 {
+	font-family: "Bebas Neue", sans-serif;
+	font-size: 26px;
+	color: #B6465F;
+}
+
+h4{
+	font-family: "Inter", sans-serif;
+	color: rgba(73, 0, 0, 0.9);
+	font-size: 12px;
+	text-align: center;
+
+}
+
+#image_lien {
+	display: flex;
+	margin : 20px
+}
+
+#JM{
+	width: 40px;
+	height: 40px;
+}
+
+body {
+	line-height: 1.5;
+	letter-spacing: 0.08px;
+	background-color: #d3d3d3;
+}
+
+a {
+	color: #6c757d;
+	margin: 10px;
+}
+
+
+div {
+	margin: 20px;
+	padding: 10px;
+	
+}
+
+#paragraphe {
+	margin: 20px;
+}
+
+.card {
+	display: flex;
+	justify-content: space-around;
+}
+
+
+#image {
+	text-align: center;
+}
+
+.texte {
+	color: red;
+}
+
+#lien_article{
+	margin: 60px;
+}
+
+
+
+
+
